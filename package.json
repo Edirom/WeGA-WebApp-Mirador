@@ -16,7 +16,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "mirador": "^4.3.0",
-    "mirador-image-tools": "^1.0.2"
+    "mirador-image-tools": "^1.0.3"
   },
   "devDependencies": {
     "parcel": "^2.0.0",
